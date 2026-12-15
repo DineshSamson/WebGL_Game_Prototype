@@ -35,6 +35,7 @@ public class PlayerController : MonoBehaviour
         }
 
         moving = kb.wKey.isPressed || kb.upArrowKey.isPressed;
+       
 
         Plane floor = new Plane(Vector3.up, transform.position);
         Ray ray = cam.ScreenPointToRay(mouse.position.ReadValue());
